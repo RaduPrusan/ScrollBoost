@@ -140,6 +140,14 @@ ScrollBoost.exe
     └── HotkeyForm              Global hotkey (Ctrl+Shift+ScrollLock)
 ```
 
+## Release integrity
+
+Release builds are unsigned unless a signed binary is explicitly noted on the release page. Verify downloaded release archives with the accompanying `.sha256` checksum file when available.
+
+```powershell
+Get-FileHash .\ScrollBoost-win-x64.zip -Algorithm SHA256
+```
+
 ## License
 
 MIT
